@@ -8,6 +8,6 @@ The second work contains straight lines with different colors, forming big geome
 ![](http://ww1.sinaimg.cn/large/801b780agw1f8o5q1nne8j21kw16o1kx.jpg)
 ![](http://ww4.sinaimg.cn/large/801b780agw1f8o5q4dcchj21kw23ub29.jpg)
 I think the most interesting thing in this exhibition is this paper at the entrance. On the paper, there is a set of interesting “random games”. For example, I can draw a grid with different colors. Also, if I put the code in Stratum 1.2.2 in processing, I will get a few diagonal lines. 
+![](http://ww1.sinaimg.cn/large/801b780agw1f8o8l40pbhj21kw0wsgw7.jpg)
 
-All in all, this exhibition gives me a lot of inspiration on things can be done with code. 
-
+All in all, this exhibition gives me a lot of inspiration on things can be done with code. I am considering making something more interactive in my final project. 
