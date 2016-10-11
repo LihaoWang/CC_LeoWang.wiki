@@ -6,9 +6,8 @@ For instance, in this first work, the random curves are lengthening and moving, 
 ![](http://ww1.sinaimg.cn/large/801b780agw1f8o5q1nne8j21kw16o1kx.jpg)
 The second work contains straight lines with different colors, forming big geometric shapes. This is my favorite piece among the four because it expresses a feeling of three dimensions. In addition, the transition of colors is quite natural and smooth. The third and fourth items are similar to the second one, but different in size. 
 ![](http://ww1.sinaimg.cn/large/801b780agw1f8o5q1nne8j21kw16o1kx.jpg)
-
-I think the most interesting thing in this exhibition is this paper at the entrance. On the paper, there is a set of interesting “random games”. For example, I can draw a grid with different colors. Also, if I put the code in Stratum 1.2.2 in processing, I will get a few diagonal lines. 
 ![](http://ww4.sinaimg.cn/large/801b780agw1f8o5q4dcchj21kw23ub29.jpg)
+I think the most interesting thing in this exhibition is this paper at the entrance. On the paper, there is a set of interesting “random games”. For example, I can draw a grid with different colors. Also, if I put the code in Stratum 1.2.2 in processing, I will get a few diagonal lines. 
 
 All in all, this exhibition gives me a lot of inspiration on things can be done with code. 
 
