@@ -21,12 +21,12 @@ In addition, I need to explore more p5 libraries. (maybe use camera to detect us
 I will expect my users to keep thinking and discovering during the process because I think it is really fun. 
 
 ##Calendar
--Nov 15 - Nov 18: Refine ideas and create the story outline
+Nov 15 - Nov 18: Refine ideas and create the story outline
 
--Nov 19 - Nov 24: Prepare the materials needed and construct the basic structure of the program
+Nov 19 - Nov 24: Prepare the materials needed and construct the basic structure of the program
 
--Nov 25 - Dec 6: Start adding more contents and refine the user experience based on the concepts of game design
+Nov 25 - Dec 6: Start adding more contents and refine the user experience based on the concepts of game design
 
--Dec 7 - Dec 15: Do user testing and figure out the bugs in the program
+Dec 7 - Dec 15: Do user testing and figure out the bugs in the program
 
--Dec 15 - Dec 20: Continue refining the user experience and make it immersive. 
+Dec 15 - Dec 20: Continue refining the user experience and make it immersive. 
