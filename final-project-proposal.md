@@ -1,5 +1,5 @@
-#final project proposal
-Brief description of the concept and inspiration for creating the project. I would like to make a game that integrated suspense and horror. It will be like a story and have a main story line. Hints and clues will be given during the process for users to navigate. (I am still thinking about the main story) This idea was inspired by a popular game called ‘her story’, which uses simple interface and bgm to create the atmosphere of terror.
+##Brief description of the concept and inspiration for creating the project.
+ I would like to make a game that integrated suspense and horror. It will be like a story and have a main story line. Hints and clues will be given during the process for users to navigate. (I am still thinking about the main story) This idea was inspired by a popular game called ‘her story’, which uses simple interface and bgm to create the atmosphere of terror.
 
 What does it look like? (A sketch would be helpful here!)
 I will use pictures and videos (shot by myself) to progress the timeline. Users need to find the clues shown on the screen (text and images)
