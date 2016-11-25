@@ -3,6 +3,7 @@
 
 ##Story
 ![](http://ww1.sinaimg.cn/large/65e4f1e6gw1fa44vbpq3bj21kw06mq5x.jpg)
+Story Background: James accidentally broke into a secret house and was not able to get out. He had to make several right decisions in order to get out of the house. 
 
 ##What does it look like? (A sketch would be helpful here!)
 I will use pictures and videos (shot by myself) to progress the timeline. The theme will mainly be darkness. Users need to find the clues shown on the screen (text and images)
