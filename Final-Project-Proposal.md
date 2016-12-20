@@ -1,23 +1,22 @@
 ##Brief description of the concept and inspiration for creating the project.
- I would like to make a game that integrated suspense and horror. It will be like a story and have a main story line. Hints and clues will be given during the process for users to navigate. (I am still thinking about the main story) This idea was inspired by a popular game called ‘her story’, which uses simple interface and bgm to create the atmosphere of terror.
+ I plan to make a "choose your own adventure" game that integrated suspense and horror. It will be like a story and have a main story line. Hints and clues will be given during the process for users to navigate. This idea was inspired by a popular mobile game called ‘her story’, which uses simple interface and bgm to create the atmosphere of terror.
 
 ##Story
 ![](http://ww1.sinaimg.cn/large/65e4f1e6gw1fa44vbpq3bj21kw06mq5x.jpg)
 ▲The basic timeline of the game
-
-Story Background: James accidentally broke into a secret house and was not able to get out. He had to make several right decisions in order to get out of the house. 
+The story is based on a dorm room environment. The users have to make a set of wise decisions and ensure the "HP" value doesn't go to zero. At the end of game, users will realize that the horror story is just a nightmare. 
 
 ##What does it look like? (A sketch would be helpful here!)
-I will use pictures and videos (shot by myself) to progress the timeline. The theme will mainly be darkness. Users need to find the clues shown on the screen (text and images)
+I will use pictures (taken by myself) to progress the timeline. The theme will mainly be darkness. Users just have to click the choices shown on the screen. 
 
 ##Processing or p5.js? Any other software, hardware, or materials? 
-I will probably use p5.js because it is more powerful and I can create more animation with it. 
+I will use processing because it's more stable. Also, I won't use any web data or api. So processing is suitable for this project.
 
 ##Will you exhibit the project on your laptop? Any other potential technical or physical needs?
 I will exhibit the project on my laptop. 
 
 ##What skills and techniques do you already know?
-Basic stills of p5.js, basic user interface design
+Basic skills of p5.js, basic user interface design
 
 ##What skills and techniques do you need to research and learn?
 I need to learn more about the concepts of game design (for example, how to make players emerged in the scene?)
