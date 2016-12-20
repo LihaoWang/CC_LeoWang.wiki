@@ -2,7 +2,7 @@
  I plan to make a "choose your own adventure" game that integrated suspense and horror. It will be like a story and have a main story line. Hints and clues will be given during the process for users to navigate. This idea was inspired by a popular mobile game called ‘her story’, which uses simple interface and bgm to create the atmosphere of terror.
 
 ##Story
-![](http://ww1.sinaimg.cn/large/65e4f1e6gw1fa44vbpq3bj21kw06mq5x.jpg)
+![](http://ww3.sinaimg.cn/large/006tNc79gw1fax3fxsyr9j31kw06sgod.jpg)
 ▲The basic timeline of the game
 The story is based on a dorm room environment. The users have to make a set of wise decisions and ensure the "HP" value doesn't go to zero. At the end of game, users will realize that the horror story is just a nightmare. 
 
